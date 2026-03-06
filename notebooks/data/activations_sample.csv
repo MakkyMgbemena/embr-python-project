@@ -1,0 +1,201 @@
+Event_ID,City,Staff_Hours,Base_Fee,Mileage_KM,Status
+EVT-1000,Brampton,6.9,300,53.3,Completed
+EVT-1001,North York,8.6,350,18.8,Completed
+EVT-1002,Hamilton,9.4,400,45.0,Completed
+EVT-1003,Brampton,8.3,300,34.3,Completed
+EVT-1004,Downtown Toronto,9.8,250,20.0,Cancelled
+EVT-1005,Vaughan,8.7,400,18.2,Completed
+EVT-1006,Brampton,9.2,250,34.0,Completed
+EVT-1007,Brampton,4.7,350,50.3,Completed
+EVT-1008,Downtown Toronto,8.4,250,6.6,Completed
+EVT-1009,North York,6.6,250,20.0,Completed
+EVT-1010,North York,7.3,400,15.0,Completed
+EVT-1011,Vaughan,7.9,250,14.8,Completed
+EVT-1012,Mississauga,9.8,350,6.4,Cancelled
+EVT-1013,Hamilton,9.9,350,54.1,Cancelled
+EVT-1014,North York,5.7,250,5.4,Cancelled
+EVT-1015,Downtown Toronto,8.4,250,8.6,Cancelled
+EVT-1016,Mississauga,8.5,400,7.1,Completed
+EVT-1017,Downtown Toronto,6.1,350,16.7,Completed
+EVT-1018,Hamilton,4.7,250,57.8,Completed
+EVT-1019,Mississauga,4.2,400,18.7,Completed
+EVT-1020,Brampton,8.7,300,39.0,Completed
+EVT-1021,North York,6.9,250,5.5,Completed
+EVT-1022,Vaughan,9.9,400,5.1,Completed
+EVT-1023,Hamilton,6.8,250,58.7,Completed
+EVT-1024,Brampton,9.9,350,38.6,Completed
+EVT-1025,Downtown Toronto,6.5,400,17.0,Completed
+EVT-1026,North York,8.8,350,8.6,Completed
+EVT-1027,Downtown Toronto,4.5,350,17.7,Completed
+EVT-1028,Downtown Toronto,7.3,300,5.9,Completed
+EVT-1029,Brampton,8.8,250,33.2,Completed
+EVT-1030,Brampton,9.5,350,34.2,Completed
+EVT-1031,Vaughan,8.9,400,16.6,Completed
+EVT-1032,North York,4.2,250,15.5,Completed
+EVT-1033,North York,6.2,400,17.6,Completed
+EVT-1034,North York,4.3,300,5.6,Completed
+EVT-1035,Downtown Toronto,4.7,350,8.0,Completed
+EVT-1036,Downtown Toronto,8.1,250,6.9,Cancelled
+EVT-1037,North York,8.3,350,12.6,Completed
+EVT-1038,Downtown Toronto,8.6,250,16.2,Completed
+EVT-1039,Brampton,9.2,300,33.3,Completed
+EVT-1040,North York,8.4,350,17.8,Completed
+EVT-1041,Hamilton,8.8,250,53.9,Completed
+EVT-1042,Brampton,4.3,300,37.0,Completed
+EVT-1043,North York,5.4,350,7.9,Completed
+EVT-1044,Hamilton,7.7,250,48.2,Completed
+EVT-1045,Hamilton,9.1,300,56.0,Completed
+EVT-1046,North York,4.0,300,19.7,Completed
+EVT-1047,Downtown Toronto,7.1,350,14.2,Completed
+EVT-1048,Brampton,8.1,400,41.2,Completed
+EVT-1049,Downtown Toronto,4.2,400,14.2,Completed
+EVT-1050,Downtown Toronto,6.4,250,5.6,Completed
+EVT-1051,Downtown Toronto,9.4,250,18.3,Completed
+EVT-1052,Brampton,8.0,250,43.6,Completed
+EVT-1053,Brampton,5.4,350,37.4,Completed
+EVT-1054,Brampton,9.1,250,37.1,Cancelled
+EVT-1055,Brampton,6.1,250,52.4,Completed
+EVT-1056,North York,9.1,400,19.7,Completed
+EVT-1057,Mississauga,5.8,400,11.9,Completed
+EVT-1058,Downtown Toronto,7.5,400,16.8,Completed
+EVT-1059,Downtown Toronto,6.4,300,14.5,Completed
+EVT-1060,Brampton,5.6,350,34.4,Completed
+EVT-1061,North York,9.3,350,7.2,Completed
+EVT-1062,Mississauga,5.1,250,19.2,Completed
+EVT-1063,Brampton,4.5,350,34.3,Completed
+EVT-1064,Mississauga,6.1,350,13.7,Cancelled
+EVT-1065,Mississauga,8.3,300,15.5,Completed
+EVT-1066,Mississauga,8.8,400,14.7,Cancelled
+EVT-1067,North York,10.0,350,19.1,Completed
+EVT-1068,Downtown Toronto,5.8,350,7.2,Completed
+EVT-1069,North York,6.4,350,12.6,Completed
+EVT-1070,Downtown Toronto,4.8,400,11.1,Completed
+EVT-1071,North York,7.4,350,12.1,Completed
+EVT-1072,Hamilton,10.0,300,31.6,Completed
+EVT-1073,Downtown Toronto,8.2,400,7.0,Cancelled
+EVT-1074,Downtown Toronto,7.6,350,9.2,Completed
+EVT-1075,Downtown Toronto,6.4,400,9.6,Completed
+EVT-1076,Downtown Toronto,9.5,250,11.4,Completed
+EVT-1077,Brampton,7.0,300,45.1,Completed
+EVT-1078,Mississauga,4.8,400,14.5,Completed
+EVT-1079,Brampton,6.2,350,55.5,Completed
+EVT-1080,Brampton,4.4,400,31.3,Cancelled
+EVT-1081,North York,5.2,250,8.3,Completed
+EVT-1082,Hamilton,4.1,250,37.1,Completed
+EVT-1083,Downtown Toronto,6.7,400,9.8,Completed
+EVT-1084,Downtown Toronto,7.8,300,5.5,Completed
+EVT-1085,Downtown Toronto,6.1,350,11.3,Cancelled
+EVT-1086,Brampton,6.5,300,31.5,Completed
+EVT-1087,North York,9.8,300,8.4,Completed
+EVT-1088,Downtown Toronto,8.5,400,13.6,Completed
+EVT-1089,Mississauga,7.2,250,13.5,Completed
+EVT-1090,Downtown Toronto,5.7,400,15.5,Completed
+EVT-1091,Brampton,9.4,400,31.6,Completed
+EVT-1092,North York,5.4,350,14.8,Completed
+EVT-1093,North York,6.0,300,9.7,Completed
+EVT-1094,North York,9.5,250,16.8,Cancelled
+EVT-1095,Mississauga,7.2,350,13.2,Completed
+EVT-1096,North York,8.5,300,11.5,Completed
+EVT-1097,Downtown Toronto,7.5,250,14.4,Completed
+EVT-1098,Downtown Toronto,7.9,300,10.4,Cancelled
+EVT-1099,Vaughan,5.8,400,12.7,Completed
+EVT-1100,Vaughan,5.4,300,16.1,Completed
+EVT-1101,Brampton,5.9,250,34.0,Completed
+EVT-1102,Downtown Toronto,4.9,350,18.8,Completed
+EVT-1103,Vaughan,9.2,250,12.6,Completed
+EVT-1104,Brampton,5.7,400,55.7,Completed
+EVT-1105,Brampton,7.4,400,43.9,Completed
+EVT-1106,North York,8.8,400,9.7,Cancelled
+EVT-1107,Downtown Toronto,8.7,400,17.6,Completed
+EVT-1108,Downtown Toronto,6.6,250,12.4,Completed
+EVT-1109,Vaughan,6.9,250,6.7,Completed
+EVT-1110,North York,10.0,300,6.1,Completed
+EVT-1111,Downtown Toronto,8.0,300,17.6,Completed
+EVT-1112,North York,8.9,400,5.8,Completed
+EVT-1113,Mississauga,9.4,350,9.2,Cancelled
+EVT-1114,Downtown Toronto,8.7,350,10.0,Completed
+EVT-1115,Hamilton,5.1,400,39.8,Completed
+EVT-1116,Brampton,7.4,350,41.4,Completed
+EVT-1117,Brampton,4.6,300,50.6,Completed
+EVT-1118,North York,7.9,300,5.2,Completed
+EVT-1119,Mississauga,9.7,350,17.4,Completed
+EVT-1120,Mississauga,7.1,250,17.8,Completed
+EVT-1121,Mississauga,6.6,350,10.6,Completed
+EVT-1122,Downtown Toronto,4.2,350,7.3,Cancelled
+EVT-1123,North York,9.8,350,14.0,Completed
+EVT-1124,Downtown Toronto,4.6,350,6.8,Completed
+EVT-1125,North York,4.2,400,10.5,Completed
+EVT-1126,North York,5.5,400,19.4,Cancelled
+EVT-1127,Downtown Toronto,4.4,350,19.9,Completed
+EVT-1128,Downtown Toronto,6.7,300,16.6,Completed
+EVT-1129,Mississauga,7.1,250,9.7,Completed
+EVT-1130,Downtown Toronto,5.9,400,15.3,Completed
+EVT-1131,Vaughan,4.3,400,15.6,Completed
+EVT-1132,Mississauga,4.7,350,10.8,Completed
+EVT-1133,North York,6.3,400,14.6,Cancelled
+EVT-1134,Mississauga,4.4,400,5.2,Completed
+EVT-1135,Downtown Toronto,8.2,400,8.1,Completed
+EVT-1136,Vaughan,5.2,350,12.9,Completed
+EVT-1137,North York,5.8,250,7.5,Completed
+EVT-1138,Brampton,6.4,250,32.5,Completed
+EVT-1139,Downtown Toronto,6.5,250,17.5,Completed
+EVT-1140,North York,4.0,300,19.8,Completed
+EVT-1141,North York,4.7,350,13.3,Completed
+EVT-1142,Vaughan,9.2,300,17.6,Completed
+EVT-1143,Mississauga,4.0,250,19.9,Completed
+EVT-1144,North York,7.0,250,7.1,Completed
+EVT-1145,Downtown Toronto,6.9,400,11.7,Completed
+EVT-1146,North York,6.0,400,10.9,Completed
+EVT-1147,Mississauga,6.6,300,6.2,Completed
+EVT-1148,North York,8.7,400,16.3,Completed
+EVT-1149,Downtown Toronto,9.0,350,11.5,Completed
+EVT-1150,Hamilton,5.6,400,48.5,Completed
+EVT-1151,Hamilton,5.9,400,35.1,Completed
+EVT-1152,Downtown Toronto,5.5,350,7.7,Completed
+EVT-1153,Mississauga,6.9,300,18.6,Completed
+EVT-1154,Downtown Toronto,8.1,350,5.7,Completed
+EVT-1155,Brampton,5.4,300,45.7,Completed
+EVT-1156,Downtown Toronto,6.0,300,9.4,Cancelled
+EVT-1157,Brampton,9.6,350,54.0,Completed
+EVT-1158,Brampton,4.3,350,44.8,Completed
+EVT-1159,Brampton,6.8,350,48.0,Completed
+EVT-1160,Downtown Toronto,8.3,300,6.3,Cancelled
+EVT-1161,Vaughan,4.9,300,8.7,Completed
+EVT-1162,Downtown Toronto,4.3,250,17.7,Completed
+EVT-1163,Downtown Toronto,4.8,350,14.6,Completed
+EVT-1164,Mississauga,9.5,350,14.7,Completed
+EVT-1165,North York,4.1,400,15.1,Cancelled
+EVT-1166,Hamilton,5.1,350,53.2,Completed
+EVT-1167,Hamilton,4.2,300,50.1,Completed
+EVT-1168,North York,4.7,250,10.5,Completed
+EVT-1169,Vaughan,7.7,250,13.1,Completed
+EVT-1170,Downtown Toronto,5.4,300,10.1,Completed
+EVT-1171,Mississauga,7.4,300,17.7,Completed
+EVT-1172,Downtown Toronto,7.5,300,12.2,Completed
+EVT-1173,Vaughan,9.1,300,16.5,Cancelled
+EVT-1174,Downtown Toronto,4.0,400,17.8,Completed
+EVT-1175,Downtown Toronto,9.1,250,12.6,Completed
+EVT-1176,North York,7.7,300,18.6,Completed
+EVT-1177,Vaughan,5.0,250,13.8,Completed
+EVT-1178,Hamilton,8.6,300,41.5,Completed
+EVT-1179,Brampton,9.1,350,51.9,Completed
+EVT-1180,Hamilton,5.5,250,46.6,Completed
+EVT-1181,Hamilton,9.5,300,58.1,Cancelled
+EVT-1182,Mississauga,6.7,250,6.6,Cancelled
+EVT-1183,North York,7.6,400,11.0,Completed
+EVT-1184,Brampton,9.9,350,41.3,Cancelled
+EVT-1185,Brampton,6.2,250,59.6,Completed
+EVT-1186,North York,8.9,250,7.7,Completed
+EVT-1187,Downtown Toronto,5.9,250,10.1,Completed
+EVT-1188,Brampton,8.8,300,33.6,Completed
+EVT-1189,Downtown Toronto,7.6,400,5.4,Completed
+EVT-1190,Vaughan,5.3,350,18.9,Completed
+EVT-1191,Downtown Toronto,6.5,400,11.7,Completed
+EVT-1192,Downtown Toronto,5.9,300,9.6,Completed
+EVT-1193,Hamilton,4.5,300,50.6,Completed
+EVT-1194,Downtown Toronto,4.2,300,5.1,Completed
+EVT-1195,Downtown Toronto,6.1,250,9.2,Completed
+EVT-1196,Mississauga,4.1,400,15.5,Completed
+EVT-1197,Hamilton,5.0,250,38.9,Completed
+EVT-1198,Downtown Toronto,8.4,300,19.7,Completed
+EVT-1199,North York,8.2,350,14.3,Completed
